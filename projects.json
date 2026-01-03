@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Modern Family Home – Okahandja",
+    "image": "assets/images/project-1-ai.jpg",
+    "features": ["3 Bedrooms", "Open Plan", "Garage"]
+  },
+  {
+    "title": "House Under Construction",
+    "image": "assets/images/project-2-ai.jpg",
+    "features": ["Strong Foundation", "Modern Design"]
+  },
+  {
+    "title": "Starter Family Home",
+    "image": "assets/images/project-3-ai.jpg",
+    "features": ["Affordable", "Expandable"]
+  },
+  {
+    "title": "Luxury Finish Home",
+    "image": "assets/images/project-4-ai.jpg",
+    "features": ["Premium Materials", "Modern Look"]
+  }
+]

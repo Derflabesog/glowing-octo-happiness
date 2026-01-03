@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DIY Blog – Heart of Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- HEADER -->
+<header class="fixed top-0 left-0 w-full bg-white shadow z-50">
+  <div class="container mx-auto px-6 flex justify-between items-center h-16">
+    <a href="index.html" class="text-2xl font-bold text-blue-600">Heart of Home</a>
+    <nav class="hidden md:flex space-x-6 font-semibold text-gray-700 items-center">
+      <a href="index.html" class="hover:text-blue-600 transition">Home</a>
+      <a href="about.html" class="hover:text-blue-600 transition">About</a>
+      <a href="projects.html" class="hover:text-blue-600 transition">Projects</a>
+      <a href="services.html" class="hover:text-blue-600 transition">Services</a>
+      <a href="diy.html" class="text-blue-600 transition">DIY Blog</a>
+      <a href="contact.html" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">Contact</a>
+    </nav>
+    <!-- Mobile Hamburger -->
+    <div class="md:hidden">
+      <button id="menuBtn" class="focus:outline-none">
+        <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md">
+    <a href="index.html" class="block px-6 py-3 hover:bg-gray-100">Home</a>
+    <a href="about.html" class="block px-6 py-3 hover:bg-gray-100">About</a>
+    <a href="projects.html" class="block px-6 py-3 hover:bg-gray-100">Projects</a>
+    <a href="services.html" class="block px-6 py-3 hover:bg-gray-100">Services</a>
+    <a href="diy.html" class="block px-6 py-3 bg-gray-100 text-blue-600">DIY Blog</a>
+    <a href="contact.html" class="block px-6 py-3 hover:bg-gray-100">Contact</a>
+  </div>
+</header>
+
+<section class="py-16 mt-16">
+  <div class="max-w-3xl mx-auto px-6 bg-white p-6 rounded shadow">
+
+    <h1 class="text-3xl font-bold mb-4">
+      How to Plan a Family Home in Namibia
+    </h1>
+
+    <p class="text-sm text-gray-500 mb-6">
+      Posted by Heart of Home • DIY Construction
+    </p>
+
+    <img src="assets/images/project-1.jpg" class="rounded mb-6 w-full object-cover">
+
+    <div class="space-y-4 text-gray-700 leading-relaxed">
+      <p>Planning a family home in Namibia requires careful consideration of climate, land type, budget, and future expansion.</p>
+
+      <p>A strong foundation is critical, especially in areas like Okahandja where soil and rock conditions vary.</p>
+
+      <p>Always plan with long-term family growth in mind, including space for garages, flats, or extensions.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/264814425143" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg z-50" target="_blank">💬</a>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+</script>
+
+</body>
+</html>
